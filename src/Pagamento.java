@@ -6,12 +6,19 @@ public class Pagamento {
 
 
     public double  lervalor(String mensagem){
-        System.out.println(mensagem);
-    if(true){
-        return Double.parseDouble(sc.nextLine());
-    }else{
-        return -1;
+    while(true){  
+     try { 
+       System.out.println(mensagem);
+       return Double.parseDouble(sc.nextLine());
+     } catch (Exception e) {
+       System.out.println("Valor inválido!");
+       return -1;
+
     }
+       
+    
 
    
-}}
+}
+}
+}

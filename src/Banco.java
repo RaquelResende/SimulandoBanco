@@ -20,13 +20,15 @@ public class Banco {
       System.out.println("2 Sacar");
       System.out.println("3 Depósito");
       System.out.println("4 SAIR ");
-           System.out.println("Escolha uma opçao ");
-            opcao = Integer.parseInt(Pagamento.sc.nextLine());
+      System.out.println("Escolha uma opçao ");
+            
 
         try {
+           opcao = Integer.parseInt(Pagamento.sc.nextLine());
             
         } catch (Exception e) {
             opcao = -1;
+            System.out.println("Opção inválida!");
         }
       switch (opcao) {
           case 1 :
