@@ -31,10 +31,12 @@ public class ContaBancaria extends  Pagamento{
         double valor = lervalor("Digite o valor do pagamento");
         if (valor <= 0) {
             System.out.println("Valor Inválido!");
+            return;
         }
         // verificar saldo (Valor <= saldo)
         if (valor > saldo) {
             System.out.println("Saldo Insuficiente para o pagamento!");
+            return;
         }
         // realizar a operação
         saldo = saldo - valor;
@@ -48,10 +50,12 @@ public class ContaBancaria extends  Pagamento{
         double valor = lervalor("Digite o valor do saque");
         if (valor <= 0) {
             System.out.println("Valor Inválido!");
+            return;
         }
         // verificar saldo (Valor <= saldo)
         if (valor > saldo) {
             System.out.println("Saldo Insuficiente para o pagamento!");
+            return;
         }
         // realizar a operação
         saldo = saldo - valor;
@@ -65,6 +69,7 @@ public class ContaBancaria extends  Pagamento{
         // double valor = 0;
         if (valor <= 0) {
             System.out.println("Valor Inválido!");
+            return;
         }
         // realizar a operação
         saldo = saldo + valor;

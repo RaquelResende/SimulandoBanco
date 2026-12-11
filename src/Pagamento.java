@@ -11,7 +11,7 @@ public class Pagamento {
        System.out.println(mensagem);
        return Double.parseDouble(sc.nextLine());
      } catch (Exception e) {
-       System.out.println("Valor inválido!");
+       System.out.println("Valor inválido!Erro:" +e);
        return -1;
 
     }

@@ -28,7 +28,7 @@ public class Banco {
             
         } catch (Exception e) {
             opcao = -1;
-            System.out.println("Opção inválida!");
+            System.out.println("Opção inválida!Erro:"+ e );
         }
       switch (opcao) {
           case 1 :
